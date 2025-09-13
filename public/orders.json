@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "customerName": "Maya",
+    "description": "ordinary products",
+    "createdAt": "2025-09-10",
+    "status": "New"
+  },
+  {
+    "id": 2,
+    "customerName": "Omar",
+    "description": "bookings some daily products",
+    "createdAt": "2025-09-11",
+    "status": "In Progress"
+  },
+  {
+    "id": 3,
+    "customerName": "Lina",
+    "description": "fixing a problem",
+    "createdAt": "2025-09-12",
+    "status": "Done"
+  },
+  {
+    "id": 4,
+    "customerName": "Sara",
+    "description": "update goals",
+    "createdAt": "2025-09-13",
+    "status": "New"
+  },
+  {
+    "id": 5,
+    "customerName": "Ali",
+    "description": "booking some features",
+    "createdAt": "2025-09-14",
+    "status": "In Progress"
+  }
+]
